@@ -1,4 +1,7 @@
 # ReportBuilder
+![ReportBuilder demo](reportbuilder-demo.gif)
+
+![Sample report](reportbuilder-report-screenshot.png)
 
 **Assemble EvidenceVault findings and a LootLog timeline into one client-ready pentest report.**
 
